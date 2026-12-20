@@ -1,0 +1,22 @@
+# Secrets & local settings
+.env
+settings.json
+
+# Storage & exports
+data/
+exports/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.tmp
+
+# Environment
+.venv/
+venv/
+ENV/
